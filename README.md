@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Paul 👋
 
-<!--
-**paultursuru/paultursuru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior fullstack engineer at **[Wemind](https://wemind.io)** (Rails Monolith + Vue.js/TypeScript).  
+Based in Lausanne. Background in Fine Arts and technical teaching.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Currently building **[MeridianWay](https://github.com/paultursuru/meridian)** — a walking navigation app that routes you through sun or shade ([meridian-way.ch](https://meridian-way.ch))
+- Published **[mark-don](https://github.com/paultursuru/mark-don)**, a Rails gem that serves any view as Markdown via `.md` URLs
+- Built **[GitBar](https://github.com/paultursuru/gitbar)**, a macOS menu bar plugin to monitor GitHub PRs — presented at Geneva.rb (Jan 2026)
+
+---
+
+📫 [paul-lahana.com](https://dev.paul-lahana.com) · [LinkedIn](https://www.linkedin.com/in/paul-lahana)
